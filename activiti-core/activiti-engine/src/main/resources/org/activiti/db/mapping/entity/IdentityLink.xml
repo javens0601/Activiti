@@ -90,7 +90,7 @@
   </select>
 
   <select id="selectIdentityLinksByTask" parameterType="org.activiti.engine.impl.db.ListQueryParameterObject" resultMap="identityLinkResultMap">
-    select * from ${prefix}ACT_RU_IDENTITYLINK where TASK_ID_ = #{parameter}
+    select * from ${prefix}ACT_RU_IDENTITYLINK where TASK_ID_ = #{parameter} order by ID_
   </select>
 
   <select id="selectIdentityLinksByProcessInstance" parameterType="org.activiti.engine.impl.db.ListQueryParameterObject" resultMap="identityLinkResultMap">
